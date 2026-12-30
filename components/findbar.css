@@ -65,6 +65,7 @@ findbar toolbarbutton,
   padding: 2px 8px !important;
   margin: 1px !important;
   color: var(--kde-window-fg) !important;
+  filter: brightness(0) invert(1) !important;
   font-family: "Noto Sans", sans-serif !important;
   transition: background-color 0.15s ease, border-color 0.15s ease !important;
 }
