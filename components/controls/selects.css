@@ -65,7 +65,6 @@
     min-height: 30px !important;
     color: inherit !important;
     font-family: "Noto Sans", sans-serif !important;
-    font-size: 12.5px !important;
   }
 
   .select-wrapper .select-option-icon {
@@ -100,7 +99,6 @@
     min-height: 32px !important;
     padding: 4px 28px 4px 10px !important;
     font-family: "Noto Sans", sans-serif !important;
-    font-size: 12.5px !important;
     box-shadow: none !important;
     outline: none !important;
     cursor: pointer !important;

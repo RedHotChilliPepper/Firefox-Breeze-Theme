@@ -54,7 +54,6 @@
     min-height: 26px !important;
     height: 26px !important;
     font-family: "Noto Sans", sans-serif !important;
-    font-size: 12.5px !important;
     transition: background-color 0.15s ease, border-color 0.15s ease !important;
   }
 

@@ -33,7 +33,6 @@ findbar {
   height: 26px !important;
   padding: 2px 8px !important;
   font-family: "Noto Sans", sans-serif !important;
-  font-size: 13px !important;
   box-sizing: border-box !important;
   transition: border-color 0.15s ease, box-shadow 0.15s ease !important;
 }
@@ -67,7 +66,6 @@ findbar toolbarbutton,
   margin: 1px !important;
   color: var(--kde-window-fg) !important;
   font-family: "Noto Sans", sans-serif !important;
-  font-size: 13px !important;
   transition: background-color 0.15s ease, border-color 0.15s ease !important;
 }
 
@@ -110,7 +108,6 @@ findbar toolbarbutton:not([disabled="true"]):is(:active, [checked]:not([checked=
 .findbar-find-status,
 .found-matches {
   color: var(--kde-window-fg-inactive) !important;
-  font-size: 12px !important;
   font-family: "Noto Sans", sans-serif !important;
   margin-inline-start: 6px !important;
 }

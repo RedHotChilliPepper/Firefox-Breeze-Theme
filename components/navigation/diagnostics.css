@@ -45,7 +45,8 @@
     margin: 4px 0 !important;
     padding: 5px 10px !important;
     box-sizing: border-box !important;
-    font: 13px/20px "Noto Sans", sans-serif !important;
+    font-family: "Noto Sans", sans-serif !important;
+    line-height: 20px !important;
   }
   #categories hr {
     border: none !important;

@@ -152,7 +152,6 @@
   color: var(--kde-window-fg) !important;
   padding: 3px 8px !important;
   font-family: "Noto Sans", sans-serif !important;
-  font-size: 11px !important;
   box-shadow: 0 2px 6px var(--palette-alpha-black-35) !important;
 }
 
@@ -165,7 +164,8 @@ tooltip {
   border: 1px solid var(--palette-dialog-border) !important;
   border-radius: 4px !important;
   padding: 4px 6px !important;
-  font: 13px/1.4 "Noto Sans", sans-serif !important;
+  font-family: "Noto Sans", sans-serif !important;
+  line-height: 1.4 !important;
   box-shadow: 0 2px 6px var(--palette-alpha-black-35) !important;
 }
 

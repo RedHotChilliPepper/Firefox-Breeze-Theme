@@ -16,7 +16,6 @@
     background-color: var(--palette-view-bg) !important;
     color: var(--palette-text-main) !important;
     font-family: "Hack", "JetBrains Mono", "Noto Sans Mono", monospace !important;
-    font-size: 13px !important;
     line-height: 1.55 !important;
     margin: 0 !important;
   }

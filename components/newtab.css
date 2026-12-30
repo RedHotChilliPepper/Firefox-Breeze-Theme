@@ -151,7 +151,6 @@
     padding: 6px 12px 6px 32px !important;
     color: var(--palette-blue-accent) !important;
     fill: var(--palette-blue-accent) !important;
-    font-size: 13px !important;
     text-decoration: none !important;
     transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease !important;
   }

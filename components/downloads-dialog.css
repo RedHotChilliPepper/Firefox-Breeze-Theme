@@ -22,7 +22,6 @@
   margin: 0 !important;
   color: var(--palette-text-dim) !important;
   font-family: "Noto Sans", sans-serif !important;
-  font-size: 13px !important;
   text-align: center !important;
 }
 
@@ -121,7 +120,6 @@
   margin: 2px !important;
   min-height: 30px !important;
   font-family: "Noto Sans", sans-serif !important;
-  font-size: 12.5px !important;
   font-weight: 500 !important;
   text-align: center !important;
   justify-content: center !important;

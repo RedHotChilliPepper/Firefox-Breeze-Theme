@@ -7,7 +7,6 @@
     --pip-control-size: 28px;
     --pip-slider-track-size: 6px;
     --pip-slider-thumb-size: 16px;
-    --pip-time-font-size: 14px;
     --player-bg-color: var(--palette-view-bg) !important;
     --player-control-icon-fill: var(--palette-text-main) !important;
     --close-btn-fill-color: var(--palette-text-main) !important;
@@ -174,7 +173,6 @@
     margin-inline: 4px !important;
     color: var(--palette-text-main) !important;
     font-family: "Noto Sans", sans-serif !important;
-    font-size: var(--pip-time-font-size) !important;
     line-height: var(--pip-control-size) !important;
     font-variant-numeric: tabular-nums !important;
     white-space: nowrap !important;
@@ -232,7 +230,6 @@
     border: 1px solid var(--palette-border-dark) !important;
     border-radius: 4px !important;
     font-family: "Noto Sans", sans-serif !important;
-    font-size: 12px !important;
     opacity: 1 !important;
     box-shadow: none !important;
   }
@@ -248,7 +245,6 @@
     background: var(--palette-window-bg) !important;
     color: var(--palette-text-main) !important;
     font-family: "Noto Sans", sans-serif !important;
-    font-size: 12px !important;
     opacity: 1 !important;
     box-shadow: none !important;
   }
@@ -295,7 +291,6 @@
       --pip-control-size: 24px;
       --pip-slider-track-size: 5px;
       --pip-slider-thumb-size: 14px;
-      --pip-time-font-size: 12px;
     }
     #controls-bottom { width: calc(100% - 12px) !important; padding: 4px 6px !important; gap: 2px !important; }
     #timestamp { margin-inline: 2px !important; }

@@ -7,7 +7,7 @@
   :root {
     background: var(--palette-window-bg) !important;
     color: var(--palette-text-main) !important;
-    font: 13px "Noto Sans", sans-serif !important;
+    font-family: "Noto Sans", sans-serif !important;
     color-scheme: dark !important;
     --background-color-canvas: var(--palette-window-bg) !important;
     --background-color-box: var(--palette-view-bg) !important;

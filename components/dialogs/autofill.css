@@ -20,7 +20,6 @@
   .editCreditCardForm > div,
   .editAddressForm > label {
     color: var(--palette-text-main) !important;
-    font-size: 13px !important;
   }
 
   .editCreditCardForm .label-text,

@@ -16,7 +16,6 @@
   #findbar,
   dialog {
     font-family: "Noto Sans", "Cantarell", system-ui, sans-serif !important;
-    font-size: 13px !important;
     color: var(--palette-text-main) !important;
   }
 
@@ -54,7 +53,6 @@
     border-radius: 4px !important;
     color: var(--palette-text-main) !important;
     font-family: "Noto Sans", sans-serif !important;
-    font-size: 13px !important;
     box-shadow: none !important;
   }
 
@@ -63,7 +61,7 @@
   }
 
   .dropdownToolbarButton > select {
-    font: 13px "Noto Sans", sans-serif !important;
+    font-family: "Noto Sans", sans-serif !important;
     color: var(--palette-text-main) !important;
     background-color: transparent !important;
   }

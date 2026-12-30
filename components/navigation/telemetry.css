@@ -3,7 +3,9 @@
 @-moz-document url-prefix("about:telemetry"), url-prefix("chrome://global/content/aboutTelemetry") {
   #categories > .heading {
     padding: 0 10px 12px !important;
-    font: 600 14px/20px "Noto Sans", sans-serif !important;
+    font-weight: 600 !important;
+    font-family: "Noto Sans", sans-serif !important;
+    line-height: 20px !important;
   }
   #categories > .category {
     padding: 0 !important;
@@ -25,7 +27,6 @@
     min-height: 36px !important;
   }
   #category-raw { position: static !important; margin-block-start: 16px !important; }
-  #home-section { font-size: 15px !important; }
 }
 
 

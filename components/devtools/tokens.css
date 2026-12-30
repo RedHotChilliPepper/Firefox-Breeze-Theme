@@ -38,9 +38,6 @@
     --blue-55: var(--palette-blue-accent) !important;
     --blue-60: var(--palette-btn-primary) !important;
     /* Kate reference: readable UI, neutral editor, and white toolbar glyphs. */
-    --theme-body-font-size: 13px !important;
-    --theme-code-font-size: 13px !important;
-    --theme-code-line-height: calc(18 / 13) !important;
     --theme-toolbar-height: 30px !important;
     --theme-toolbar-tall-height: 32px !important;
     --editor-header-height: 33px !important;
@@ -91,7 +88,6 @@
     --row-alt-background-color: var(--palette-zebra-odd) !important;
     --row-hover-background-color: var(--palette-alpha-blue-14) !important;
     font-family: "Noto Sans", "Cantarell", system-ui, sans-serif !important;
-    font-size: var(--theme-body-font-size) !important;
     color: var(--palette-text-main) !important;
   }
 

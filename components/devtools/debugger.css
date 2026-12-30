@@ -9,7 +9,6 @@
   .accordion-header {
     border-radius: 4px !important;
     box-shadow: inset 0 0 0 1px transparent !important;
-    font-size: 13px !important;
     color: var(--palette-text-main) !important;
   }
 
@@ -36,7 +35,6 @@
 
   .accordion-header-label {
     color: inherit !important;
-    font-size: 13px !important;
   }
 
   .breakpoints-options > label {
