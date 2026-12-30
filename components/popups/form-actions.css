@@ -9,7 +9,7 @@
   color: var(--palette-text-main) !important;
   min-height: 30px !important;
   padding: 4px 8px !important;
-  font: 13px "Noto Sans", sans-serif !important;
+  font-family: "Noto Sans", sans-serif !important;
   box-shadow: none !important;
 }
 

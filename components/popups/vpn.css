@@ -23,7 +23,6 @@
   box-shadow: 0 10px 30px var(--palette-alpha-black-65) !important;
   color: var(--palette-text-main) !important;
   font-family: "Noto Sans", sans-serif !important;
-  font-size: 13px !important;
   line-height: 1.45 !important;
 }
 
@@ -58,7 +57,6 @@
 
 #unauthenticated-vpn-title,
 .vpn-title {
-  font-size: 18px !important;
   font-weight: 600 !important;
   line-height: 1.35 !important;
   margin: 0 0 8px !important;
@@ -71,7 +69,6 @@
 }
 
 .vpn-description {
-  font-size: 13px !important;
   line-height: 1.45 !important;
 }
 
@@ -91,13 +88,11 @@
 #unauthenticated-footer {
   margin-block: 12px 0 !important;
   color: var(--palette-text-dim) !important;
-  font-size: 12px !important;
   line-height: 1.45 !important;
   text-align: center !important;
 }
 
 #ipprotection-header-content {
-  font-size: 14px !important;
   color: var(--palette-text-main) !important;
   font-family: "Noto Sans", sans-serif !important;
   font-weight: 600 !important;
@@ -109,7 +104,6 @@
   color: var(--palette-text-dim) !important;
   border-radius: 4px !important;
   padding: 1px 5px !important;
-  font-size: 12px !important;
 }
 
 #ipprotection-header-button {
@@ -139,7 +133,6 @@
   --button-border-radius: 4px !important;
   --button-min-height: 32px !important;
   --button-padding: 6px 14px !important;
-  --button-font-size: 13px !important;
   --button-font-weight: 600 !important;
   --button-border: 1px solid var(--palette-border-dark) !important;
   --button-background-color: var(--palette-button-bg) !important;

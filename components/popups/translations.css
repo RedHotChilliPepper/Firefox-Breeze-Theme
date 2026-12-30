@@ -23,7 +23,6 @@
   width: 380px !important;
   max-width: calc(100vw - 24px) !important;
   font-family: "Noto Sans", sans-serif !important;
-  font-size: 13px !important;
 }
 
 .translations-panel-header,
@@ -34,7 +33,6 @@
 }
 
 .translations-panel-header-wrapper {
-  font-size: 13px !important;
   font-weight: 600 !important;
   margin: 0 !important;
 }
@@ -88,7 +86,6 @@
   min-height: 30px !important;
   padding: 4px 16px !important;
   font-family: "Noto Sans", sans-serif !important;
-  font-size: 13px !important;
   font-weight: 500 !important;
   box-shadow: none !important;
 }

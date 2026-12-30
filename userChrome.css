@@ -36,3 +36,8 @@
 
 /* Optional KDE colors; the default palette remains unchanged while disabled. */
 @import "palette-sync.css";
+
+/* Keep browser chrome controls dark. Web content keeps the page color scheme. */
+:root {
+  color-scheme: dark !important;
+}

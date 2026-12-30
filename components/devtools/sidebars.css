@@ -28,7 +28,6 @@
     color: var(--palette-text-main) !important;
     box-sizing: border-box !important;
     box-shadow: none !important;
-    font-size: 13px !important;
   }
 
   .sidebar-item {

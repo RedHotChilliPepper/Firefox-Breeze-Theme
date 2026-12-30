@@ -17,7 +17,6 @@
     min-height: 26px !important;
     padding: 4px 18px 4px 8px !important;
     box-sizing: border-box !important;
-    font-size: 12px !important;
     line-height: 17px !important;
     background-color: var(--palette-treeheader-bg) !important;
     color: var(--palette-text-dim) !important;
@@ -40,7 +39,6 @@
     min-height: 28px !important;
     padding: 5px 8px !important;
     box-sizing: border-box !important;
-    font-size: 13px !important;
     line-height: 18px !important;
     background-color: var(--palette-view-bg) !important;
     color: var(--palette-text-main) !important;
@@ -91,7 +89,6 @@
 
   /* Heap/tree virtualization owns its row metrics; only change its colors. */
   #heap-view {
-    font-size: 13px !important;
   }
 
   

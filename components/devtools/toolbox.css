@@ -33,7 +33,7 @@
     transition: background-color .15s ease, border-color .15s ease !important;
   }
   .devtools-tab-label,
-  .tabs-menu-item > a { font-size: 13px !important; color: inherit !important; padding-inline: 0 !important; }
+  .tabs-menu-item > a { color: inherit !important; padding-inline: 0 !important; }
   .tabs-menu-item > a { min-height: 26px !important; display: flex !important; align-items: center !important; }
   .devtools-tab > img { margin-inline: 0 6px !important; fill: currentColor !important; }
   .devtools-tab-line { display: none !important; }
@@ -59,7 +59,6 @@
     padding: 4px !important;
     border-radius: 4px !important;
   }
-  .devtools-toolbar label { font-size: 13px !important; }
   .devtools-filterinput,
-  .devtools-searchinput { box-sizing: border-box !important; min-height: 26px !important; font: 13px "Noto Sans", sans-serif !important; }
+  .devtools-searchinput { box-sizing: border-box !important; min-height: 26px !important; font-family: "Noto Sans", sans-serif !important; }
 }

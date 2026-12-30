@@ -5,7 +5,6 @@
 
 :root,
 :host {
-  color-scheme: dark !important;
 
   /* Solid Surface & View Backgrounds */
   --palette-view-bg: #141618;

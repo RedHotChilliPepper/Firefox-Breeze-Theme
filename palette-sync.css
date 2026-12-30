@@ -3,7 +3,6 @@
    Regenerate after KDE changes; restart Firefox to reload changed CSS files. */
 @media -moz-pref("colour-sync") {
 :root, :host {
-  color-scheme: dark !important;
   --palette-view-bg: #222233 !important;
   --palette-tabstrip-bg: #1e1e2e !important;
   --palette-treeheader-bg: #1e1e2e !important;
@@ -119,5 +118,10 @@
   --sync-selection-fg: #ffffff !important;
   --sync-tooltip-bg: #101019 !important;
   --sync-tooltip-fg: #cdd6f4 !important;
+}
+@-moz-document url-prefix("about:"), url-prefix("chrome://"), url-prefix("resource://"), url-prefix("moz-extension:") {
+:root, :host {
+  color-scheme: dark !important;
+}
 }
 }

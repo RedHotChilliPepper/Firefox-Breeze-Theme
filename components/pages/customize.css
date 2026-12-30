@@ -99,7 +99,6 @@ toolbarpaletteitem:is(:hover, :focus-visible) {
   min-height: 30px !important;
   padding: 4px 14px !important;
   font-family: "Noto Sans", sans-serif !important;
-  font-size: 12.5px !important;
   cursor: pointer !important;
   box-shadow: none !important;
   transition: background-color 0.15s ease, border-color 0.15s ease !important;
@@ -122,7 +121,6 @@ toolbarpaletteitem:is(:hover, :focus-visible) {
   border: 1px solid var(--palette-blue-accent) !important;
   color: var(--sync-selection-fg, var(--palette-white)) !important;
   font-family: "Noto Sans", sans-serif !important;
-  font-size: 12.5px !important;
   font-weight: 600 !important;
   border-radius: var(--breeze-action-radius) !important;
   min-height: 30px !important;

@@ -37,7 +37,8 @@
     border-radius: 4px !important;
     background: transparent !important;
     color: var(--palette-text-main) !important;
-    font: 13px/18px "Noto Sans", sans-serif !important;
+    font-family: "Noto Sans", sans-serif !important;
+    line-height: 18px !important;
     box-sizing: border-box !important;
     outline: none !important;
   }

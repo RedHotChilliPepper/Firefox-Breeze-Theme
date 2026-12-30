@@ -235,7 +235,6 @@
 
 #urlbar-input {
   font-family: "Noto Sans", sans-serif !important;
-  font-size: 13px !important;
   color: var(--kde-view-fg) !important;
   height: 24px !important;
   line-height: 24px !important;
@@ -303,7 +302,6 @@
   margin: 0 !important;
   color: var(--palette-text-dim) !important;
   font-family: "Noto Sans", sans-serif !important;
-  font-size: 11px !important;
   font-weight: 600 !important;
   letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
@@ -321,13 +319,11 @@
 
 .urlbarView-title {
   color: var(--palette-text-main) !important;
-  font-size: 13px !important;
 }
 
 .urlbarView-url,
 .urlbarView-action {
   color: var(--palette-blue-accent) !important;
-  font-size: 12.5px !important;
 }
 
 .urlbarView-row:hover:not([selected]) {
@@ -447,7 +443,6 @@ panel-list > panel-item::part(button) {
   padding-inline-end: 12px !important;
   color: var(--kde-window-fg) !important;
   font-family: "Noto Sans", sans-serif !important;
-  font-size: 13px !important;
   line-height: 18px !important;
   align-items: center !important;
   border: 1px solid transparent !important;

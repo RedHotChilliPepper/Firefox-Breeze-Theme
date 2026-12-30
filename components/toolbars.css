@@ -304,7 +304,6 @@
   max-height: 24px !important;
   color: var(--kde-window-fg) !important;
   font-family: "Noto Sans", sans-serif !important;
-  font-size: 12.5px !important;
   box-shadow: none !important;
   transition: background-color 0.15s ease, border-color 0.15s ease !important;
 }
@@ -350,7 +349,6 @@ notificationbox,
   color: var(--palette-text-main) !important;
   border-bottom: 1px solid var(--palette-groove-sep) !important;
   font-family: "Noto Sans", sans-serif !important;
-  font-size: 13px !important;
 }
 
 notification-message::part(content) {
@@ -375,7 +373,6 @@ notificationbox button.notification-button,
   border: 1px solid var(--palette-blue-accent) !important;
   border-radius: var(--breeze-action-radius) !important;
   font-family: "Noto Sans", sans-serif !important;
-  font-size: 12.5px !important;
   font-weight: 500 !important;
   padding: 4px 14px !important;
   min-height: 28px !important;
@@ -462,7 +459,6 @@ notificationbox button.close:hover {
   box-shadow: none !important;
   text-shadow: none !important;
   font-family: "Noto Sans", sans-serif !important;
-  font-size: 11px !important;
   font-weight: 500 !important;
   font-variant-numeric: tabular-nums !important;
   line-height: 14px !important;

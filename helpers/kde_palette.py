@@ -166,10 +166,13 @@ def generate(path):
     lines = ['/* Generated from KDE color roles by helpers/kde_palette.py.',
              '   Independent of palette.css. Enable the Boolean colour-sync in about:config.',
              '   Regenerate after KDE changes; restart Firefox to reload changed CSS files. */',
-             '@media -moz-pref("colour-sync") {', ':root, :host {',
-             '  color-scheme: '+('dark' if dark else 'light')+' !important;']
+             '@media -moz-pref("colour-sync") {', ':root, :host {']
     lines += [f'  {key}: {value} !important;' for key,value in declarations.items()]
-    lines += ['}', '}', '']
+    lines += ['}',
+              '@-moz-document url-prefix("about:"), url-prefix("chrome://"), url-prefix("resource://"), url-prefix("moz-extension:") {',
+              ':root, :host {',
+              '  color-scheme: '+('dark' if dark else 'light')+' !important;',
+              '}', '}', '}', '']
     return '\n'.join(lines)
 
 def atomic_write(path, text):

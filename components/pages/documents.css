@@ -10,7 +10,8 @@
   html, body, pre {
     background: var(--palette-view-bg) !important;
     color: var(--palette-text-main) !important;
-    font: 13px/1.5 "Noto Sans Mono", monospace !important;
+    font-family: "Noto Sans Mono", monospace !important;
+    line-height: 1.5 !important;
   }
 }
 

@@ -15,7 +15,8 @@
 
 :is(#tab-preview-panel, #tabgroup-preview-panel) .tab-preview-content-main {
   padding: 4px 6px !important;
-  font: 13px/1.4 "Noto Sans", sans-serif !important;
+  font-family: "Noto Sans", sans-serif !important;
+  line-height: 1.4 !important;
   color: var(--sync-tooltip-fg, var(--palette-white)) !important;
 }
 

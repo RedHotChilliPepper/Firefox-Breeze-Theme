@@ -15,7 +15,6 @@
     text-shadow: none !important;
     color: var(--palette-text-main) !important;
     font-family: "Noto Sans", sans-serif !important;
-    font-size: 13px !important;
   }
 
   .devtools-toolbar > .devtools-button,

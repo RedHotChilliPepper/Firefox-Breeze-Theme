@@ -40,7 +40,6 @@ sidebar-main {
   border-bottom: 1px solid var(--kde-border-color) !important;
   padding: 6px 10px !important;
   font-family: "Noto Sans", sans-serif !important;
-  font-size: 13px !important;
   font-weight: 600 !important;
   color: var(--kde-window-fg) !important;
 }

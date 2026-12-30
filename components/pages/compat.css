@@ -18,12 +18,13 @@
     color: var(--palette-text-dim) !important;
     padding: 8px 12px !important;
     box-sizing: border-box !important;
-    font: 13px/20px "Noto Sans", sans-serif !important;
+    font-family: "Noto Sans", sans-serif !important;
+    line-height: 20px !important;
   }
   .tab:is(:hover, :focus-visible) { background-color: var(--palette-tab-hover) !important; color: var(--palette-white) !important; }
   .tab.active { border-top-color: var(--palette-blue-accent) !important; background-color: var(--palette-window-bg) !important; color: var(--palette-white) !important; }
   html, body { background-color: var(--palette-view-bg) !important; }
-  article { background-color: var(--palette-view-bg) !important; font-size: 13px !important; }
+  article { background-color: var(--palette-view-bg) !important; }
   article:nth-child(even) { background-color: var(--palette-zebra-odd) !important; }
   article:hover { background-color: var(--palette-alpha-blue-14) !important; }
   article a { color: var(--palette-blue-accent) !important; }

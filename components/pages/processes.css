@@ -2,7 +2,7 @@
 
 /* GSL 25 — process rows are native grids, so retain their hierarchy and CPU bars. */
 @-moz-document url-prefix("about:processes"), url-prefix("chrome://global/content/aboutProcesses") {
-  #process-table { background-color: var(--palette-view-bg) !important; font-size: 13px !important; }
+  #process-table { background-color: var(--palette-view-bg) !important; }
   #process-thead { height: 26px !important; background: var(--palette-treeheader-bg) !important; }
   #process-tbody { margin-top: 26px !important; }
   #process-thead tr { grid-auto-rows: 26px !important; }
@@ -14,7 +14,6 @@
     border-inline-end: 1px solid var(--palette-col-divider) !important;
     border-bottom: 1px solid var(--palette-groove-sep) !important;
     border-image: none !important;
-    font-size: 12px !important;
     padding: 4px 10px !important;
     box-sizing: border-box !important;
     max-height: none !important;

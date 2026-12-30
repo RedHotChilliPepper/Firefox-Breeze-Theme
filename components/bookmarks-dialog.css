@@ -53,7 +53,6 @@
 #editBookmarkPanelContent label[control] {
   color: var(--palette-text-main) !important;
   font-family: "Noto Sans", sans-serif !important;
-  font-size: 12.5px !important;
   font-weight: 500 !important;
   margin-top: 8px !important;
   margin-bottom: 4px !important;
@@ -76,7 +75,6 @@
   box-shadow: none !important;
   outline: none !important;
   font-family: "Noto Sans", sans-serif !important;
-  font-size: 13px !important;
   transition: border-color 0.15s ease, box-shadow 0.15s ease !important;
 }
 
@@ -231,7 +229,6 @@
   min-height: 30px !important;
   padding: 4px 16px !important;
   font-family: "Noto Sans", sans-serif !important;
-  font-size: 12.5px !important;
   font-weight: 500 !important;
   box-shadow: none !important;
   outline: none !important;
